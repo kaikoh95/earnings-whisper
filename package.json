@@ -1,0 +1,13 @@
+{
+  "name": "earnings-whisper",
+  "version": "0.1.0",
+  "description": "CLI tool to fetch upcoming earnings dates and EPS estimates for stock tickers",
+  "type": "module",
+  "bin": {
+    "earnings-whisper": "./index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT"
+}
